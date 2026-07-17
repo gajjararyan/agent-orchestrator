@@ -37,12 +37,9 @@ session-events.jsonl.*
 
 # Environment
 .direnv/
-.env
-.env.*
 !.env.example
 
 # Editor / IDE
-.vscode/
 .idea/
 *.swp
 *~
@@ -76,3 +73,4 @@ skills-lock.json
 
 # Local pnpm artifacts
 pnpm-lock.yaml
+config.bat
